@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="6dp"
+    android:background="#D1D5DB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2.2"
+        android:orientation="vertical"
+        android:background="#A7F3D0"
+        android:layout_margin="4dp"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/tvFormula"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="start|top"
+            android:text=""
+            android:textColor="#1F2937"
+            android:textSize="20sp"
+            android:maxLines="1" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="end|bottom"
+            android:text="0"
+            android:textColor="#111827"
+            android:textSize="30sp"
+            android:maxLines="1" />
+    </LinearLayout>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="7.8"
+        android:columnCount="5"
+        android:rowCount="6"
+        android:alignmentMode="alignBounds">
+
+        <Button android:id="@+id/btnSin" android:text="sin" style="@style/SciBtnStyle"/>
+        <Button android:id="@+id/btnCos" android:text="cos" style="@style/SciBtnStyle"/>
+        <Button android:id="@+id/btnTan" android:text="tan" style="@style/SciBtnStyle"/>
+        <Button android:id="@+id/btnRoot" android:text="√" style="@style/SciBtnStyle"/>
+        <Button android:id="@+id/btnExp" android:text="^" style="@style/SciBtnStyle"/>
+
+        <Button android:id="@+id/btnLog" android:text="log" style="@style/SciBtnStyle"/>
+        <Button android:id="@+id/btnLn" android:text="ln" style="@style/SciBtnStyle"/>
+        <Button android:id="@+id/btnPi" android:text="π" style="@style/SciBtnStyle"/>
+        <Button android:id="@+id/btnOpenBrac" android:text="(" style="@style/SciBtnStyle"/>
+        <Button android:id="@+id/btnCloseBrac" android:text=")" style="@style/SciBtnStyle"/>
+
+        <Button android:id="@+id/btn7" android:text="7" style="@style/NumBtnStyle"/>
+        <Button android:id="@+id/btn8" android:text="8" style="@style/NumBtnStyle"/>
+        <Button android:id="@+id/btn9" android:text="9" style="@style/NumBtnStyle"/>
+        <Button android:id="@+id/btnDel" android:text="DEL" style="@style/CasioOrangeBtnStyle"/>
+        <Button android:id="@+id/btnAC" android:text="AC" style="@style/CasioOrangeBtnStyle"/>
+
+        <Button android:id="@+id/btn4" android:text="4" style="@style/NumBtnStyle"/>
+        <Button android:id="@+id/btn5" android:text="5" style="@style/NumBtnStyle"/>
+        <Button android:id="@+id/btn6" android:text="6" style="@style/NumBtnStyle"/>
+        <Button android:id="@+id/btnMul" android:text="×" style="@style/ActionBtnStyle"/>
+        <Button android:id="@+id/btnDiv" android:text="÷" style="@style/ActionBtnStyle"/>
+
+        <Button android:id="@+id/btn1" android:text="1" style="@style/NumBtnStyle"/>
+        <Button android:id="@+id/btn2" android:text="2" style="@style/NumBtnStyle"/>
+        <Button android:id="@+id/btn3" android:text="3" style="@style/NumBtnStyle"/>
+        <Button android:id="@+id/btnAdd" android:text="+" style="@style/ActionBtnStyle"/>
+        <Button android:id="@+id/btnSub" android:text="-" style="@style/ActionBtnStyle"/>
+
+        <Button android:id="@+id/btn0" android:text="0" style="@style/NumBtnStyle"/>
+        <Button android:id="@+id/btnDot" android:text="." style="@style/NumBtnStyle"/>
+        <Button android:id="@+id/btnMatrix" android:text="MAT" style="@style/SciBtnStyle"/> <Button android:id="@+id/btnEqual" android:text="=" android:layout_columnSpan="2" style="@style/EqualBtnStyle"/>
+
+    </GridLayout>
+</LinearLayout>

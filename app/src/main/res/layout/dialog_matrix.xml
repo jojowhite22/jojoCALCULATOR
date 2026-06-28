@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#1F2937"> <TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="2x2 Matrix Calculator"
+    android:textSize="18sp"
+    android:textStyle="bold"
+    android:textColor="#F9FAFB" android:gravity="center"
+    android:paddingBottom="16dp"/>
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:layout_gravity="center">
+
+        <EditText android:id="@+id/matA" android:layout_width="70dp" android:layout_height="50dp" android:hint="a" android:textColorHint="#9CA3AF" android:inputType="numberDecimal|numberSigned" android:gravity="center" android:background="#374151" android:textColor="#FFFFFF" android:layout_margin="6dp"/>
+        <EditText android:id="@+id/matB" android:layout_width="70dp" android:layout_height="50dp" android:hint="b" android:textColorHint="#9CA3AF" android:inputType="numberDecimal|numberSigned" android:gravity="center" android:background="#374151" android:textColor="#FFFFFF" android:layout_margin="6dp"/>
+        <EditText android:id="@+id/matC" android:layout_width="70dp" android:layout_height="50dp" android:hint="c" android:textColorHint="#9CA3AF" android:inputType="numberDecimal|numberSigned" android:gravity="center" android:background="#374151" android:textColor="#FFFFFF" android:layout_margin="6dp"/>
+        <EditText android:id="@+id/matD" android:layout_width="70dp" android:layout_height="50dp" android:hint="d" android:textColorHint="#9CA3AF" android:inputType="numberDecimal|numberSigned" android:gravity="center" android:background="#374151" android:textColor="#FFFFFF" android:layout_margin="6dp"/>
+    </GridLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp">
+
+        <Button android:id="@+id/btnDet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Det (A)" android:layout_marginEnd="8dp"/>
+        <Button android:id="@+id/btnInverse" android:text="Inv (A)" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvMatrixResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Result will appear here"
+        android:textSize="16sp"
+        android:textColor="#F3F4F6"
+        android:gravity="center"
+        android:padding="10dp"
+        android:background="#4B5563"/> </LinearLayout>
